@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ten-mien-cua-ban.com/sitemap.xml
